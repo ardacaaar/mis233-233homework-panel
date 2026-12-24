@@ -29,7 +29,7 @@ A custom Grafana panel plugin.
 Clone the repository and navigate to the plugin directory:
 
 ```bash
-git clone [REPOSITORY_URL]
+git clone https://github.com/ardacaaar/mis233-233homework-panel
 cd mis233-233homework-panel
 ```
 
